@@ -53,7 +53,7 @@ This initiates deployment of the application.
 
 
 ## Testing
-Open the [webpage](Go to http://149.165.168.224:3002)
+Open the [webpage](http://149.165.168.224:3002)
 1) **Test case 1**: Correct credentials and authorized resources
   > ID -> 1 <br/>
   > Password -> password1 <br/>
