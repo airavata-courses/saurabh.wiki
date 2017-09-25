@@ -29,12 +29,22 @@ This service is written in Javascript and uses [amqplib](https://www.npmjs.com/p
 This service takes resource id as input. This service stores the resource ids and the secret resource strings in a SQLite database. It queries the database to retrieve the resource string with respect to a resource id. If the resource id is **valid**, it returns the secret resource string in the RPC response. Otherwise, it returns an error in the RPC response.
 This service is written in Java and uses [com.rabbitmq](https://www.rabbitmq.com/java-client.html) to implement the RabbitMQ RPC client.
 
-## Servers
+
+## How to set this up on your system
+1) Clone the [repo](https://github.com/airavata-courses/saurabh.git)
+1) Run `cd Assignment2` from the home directory of the project
+1) Run `docker-compose build` to build the images
+1) Run `docker-compose up` to start the containers
+
+
+## Existing set up
+### Servers
 1) **149.165.168.193** : Jenkins server 
 1) **149.165.169.11** : RabbitMQ server
 1) **149.165.168.224** : Hosts the 4 services (3 business services + 1 API service)
 
-## Set up
+
+### Starting the application on these servers
 1) Open the [URL](http://149.165.168.193:8080/job/secret_resource/build?TOKEN=secret_service)
 1) If asked for credentials, enter `admin/password`
 This initiates deployment of the application.
